@@ -3,3 +3,9 @@ node_modules/
 *.before-zh-cn-*
 *.log
 .tools/
+
+# Local reports and personal translations may contain unintended runtime text.
+/output/
+/translations.user.json
+/missing-translations.json
+/candidate-translations.json
